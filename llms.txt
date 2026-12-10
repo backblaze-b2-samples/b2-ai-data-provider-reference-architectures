@@ -40,6 +40,7 @@ Canonical Backblaze product documentation: https://www.backblaze.com/docs/cloud-
 - [img2dataset WebDataset Object Storage](https://github.com/backblaze-b2-samples/img2dataset-webdataset-object-storage): Large-batch image-text collection, validation, and reproducible WebDataset packaging.
 - [WebDataset Streaming PyTorch Training](https://github.com/backblaze-b2-samples/webdataset-streaming-pytorch-training): Manifested shards streamed directly from B2 into distributed PyTorch training.
 - [DuckDB Query-in-Place](https://github.com/backblaze-b2-samples/duckdb-query-in-place): Validation and analysis of Parquet, CSV, and JSON in B2 with materialized output slices.
+- [B2 Object Lock Incident Evidence](https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence): Object Lock legal hold or governance retention on incident evidence and the dataset and model versions behind it, with a read audit from bucket access logs.
 
 ## Sample applications: operational building blocks
 

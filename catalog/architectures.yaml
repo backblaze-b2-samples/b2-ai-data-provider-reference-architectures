@@ -423,6 +423,15 @@ samples:
     architectures: [dataloop-direct-data-pipeline, fiftyone-dataset-curation-pipeline]
     relevance: Validation, statistics, and slice creation
 
+  - id: b2-object-lock-incident-evidence
+    name: B2 Object Lock Incident Evidence
+    url: https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence
+    group: workflow
+    summary: Object Lock legal hold or governance retention on incident evidence and the dataset and model versions behind it, with a read audit from bucket access logs
+    description: Robot incident clips, telemetry, and the dataset release and model version in use are sealed with S3 Object Lock governance retention or legal hold, and reads of the sealed objects are reported from B2 bucket access logs.
+    architectures: [cvat-annotation-pipeline]
+    relevance: Legal hold and read audit for released dataset versions; complements the release retention set by the CVAT sample CLI
+
   - id: b2-event-broker
     name: B2 Event Broker
     url: https://github.com/backblaze-b2-samples/b2-event-broker

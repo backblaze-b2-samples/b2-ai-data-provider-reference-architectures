@@ -151,7 +151,7 @@ Marked = used by this architecture. Unmarked = deliberately not used.
 | SSE-B2 | [x] | Default encryption on all buckets ([example](examples/sse.json)) |
 | SSE-C | [ ] | Not needed; key custody burden |
 | Object Lock | [x] | Releases bucket |
-| Legal hold | [ ] | Add per contract if needed |
+| Legal hold | [ ] | Add per contract if needed; [B2 Object Lock Incident Evidence](https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence) shows legal hold on a release plus a read audit from bucket access logs |
 | Cloud Replication | [x] optional | Releases -> DR bucket ([example](examples/replication.json)); bucket-to-bucket, not customer delivery |
 | Included egress | [x] | Customer downloads; check [pricing/terms](https://www.backblaze.com/cloud-storage/pricing) for limits |
 | CDN delivery | [x] optional | Hot public-facing deliveries via partner CDN |

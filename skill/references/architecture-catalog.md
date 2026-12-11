@@ -112,6 +112,7 @@ Sample applications for these storage workflows. Each linked repository includes
 - [WebDataset Streaming PyTorch Training](https://github.com/backblaze-b2-samples/webdataset-streaming-pytorch-training): Manifested shards streamed directly from B2 into distributed PyTorch training.
 - [DuckDB Query-in-Place](https://github.com/backblaze-b2-samples/duckdb-query-in-place): Validation and analysis of Parquet, CSV, and JSON in B2 with materialized output slices.
 - [B2 Object Lock Incident Evidence](https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence): Object Lock legal hold or governance retention on incident evidence and the dataset and model versions behind it, with a read audit from bucket access logs.
+- [DJL Object Detection on B2 Capture](https://github.com/backblaze-b2-samples/djl-b2-capture-auto-labeling): A Java worker that runs a pinned RT-DETR detector with DJL on images as they land in B2, writes per-frame detections and a manifest last, and hands a finished batch to a consumer with a prefix-scoped, time-limited download token.
 - [B2 Event Broker](https://github.com/backblaze-b2-samples/b2-event-broker): Signed event validation, prompt acknowledgement, subscriber fan-out, and retries.
 - [B2 Browser Upload](https://github.com/backblaze-b2-samples/b2-browser-upload): Direct browser ingest with presigned S3 uploads, server-held credentials, and CORS.
 - [B2 AI and data notebooks](https://github.com/backblaze-b2-samples/notebooks): PyTorch, Ray Train/Tune, and Whisper notebooks reading B2-backed data.

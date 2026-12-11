@@ -155,7 +155,7 @@ Marked = used by this architecture. Unmarked = deliberately not used.
 | Cloud Replication | [x] optional | Releases -> DR bucket ([example](examples/replication.json)); bucket-to-bucket, not customer delivery |
 | Included egress | [x] | Customer downloads; check [pricing/terms](https://www.backblaze.com/cloud-storage/pricing) for limits |
 | CDN delivery | [x] optional | Hot public-facing deliveries via partner CDN |
-| Compute-partner delivery | [x] optional | Pre-annotation/training next to data |
+| Compute-partner delivery | [x] optional | Pre-annotation/training next to data; [DJL Object Detection on B2 Capture](https://github.com/backblaze-b2-samples/djl-b2-capture-auto-labeling) shows an on-arrival CPU detector and a scoped download-token handoff of a finished batch |
 | Standard B2 | [x] | Default for all zones |
 | B2 Overdrive | [ ] conditional | See below |
 | Local cache | [ ] conditional | See below |

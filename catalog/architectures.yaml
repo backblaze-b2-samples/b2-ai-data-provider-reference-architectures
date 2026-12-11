@@ -432,6 +432,15 @@ samples:
     architectures: [cvat-annotation-pipeline]
     relevance: Legal hold and read audit for released dataset versions; complements the release retention set by the CVAT sample CLI
 
+  - id: djl-b2-capture-auto-labeling
+    name: DJL Object Detection on B2 Capture
+    url: https://github.com/backblaze-b2-samples/djl-b2-capture-auto-labeling
+    group: workflow
+    summary: A Java worker that runs a pinned RT-DETR detector with DJL on images as they land in B2, writes per-frame detections and a manifest last, and hands a finished batch to a consumer with a prefix-scoped, time-limited download token
+    description: A long-running JVM service polls a capture prefix in a private B2 bucket, runs a pinned Apache-2.0 object detector on CPU for each new frame, writes the detections next to the images and a manifest once the producer's batch descriptor is satisfied, and gives a downstream consumer a download authorization limited to that batch.
+    architectures: [cvat-annotation-pipeline, roboflow-presigned-import-pipeline]
+    relevance: On-arrival pre-labeling of raw batches and a bounded, expiring read handoff of a finished batch to another party; complements the batch handoff in the Roboflow architecture
+
   - id: b2-event-broker
     name: B2 Event Broker
     url: https://github.com/backblaze-b2-samples/b2-event-broker

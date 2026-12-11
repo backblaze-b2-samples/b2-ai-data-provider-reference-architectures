@@ -89,6 +89,7 @@ Use the shared [dataset release contract](../../docs/dataset-release-contract.md
 - Restrict access to Label Studio storage configuration because a custom endpoint causes server-side network requests.
 - Treat delivery URLs as bearer credentials and keep their TTL short.
 - Keep administrative bucket, lifecycle, Object Lock and replication credentials out of Label Studio.
+- Anonymize faces in captured video and images before they reach annotators: [deface Video Anonymization on B2](https://github.com/backblaze-b2-samples/deface-b2-video-anonymization) blurs faces on CPU, keeps raw footage under a restricted prefix, and shares the anonymized release only through presigned links, so annotators work from the anonymized copy.
 - Put collection rights, consent basis, sensitive-data classifications, annotation provenance and permitted uses in the dataset card and machine-readable metadata.
 - Match work-bucket lifecycle and release retention to deletion obligations. Object Lock can prevent deletion for the selected period.
 

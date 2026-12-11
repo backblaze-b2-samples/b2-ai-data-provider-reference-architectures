@@ -441,6 +441,15 @@ samples:
     architectures: [cvat-annotation-pipeline, roboflow-presigned-import-pipeline]
     relevance: On-arrival pre-labeling of raw batches and a bounded, expiring read handoff of a finished batch to another party; complements the batch handoff in the Roboflow architecture
 
+  - id: deface-b2-video-anonymization
+    name: deface Video Anonymization on B2
+    url: https://github.com/backblaze-b2-samples/deface-b2-video-anonymization
+    group: workflow
+    summary: A Python CLI that blurs faces in captured video and images with deface on CPU before labeling or sharing, keeps raw footage under a restricted prefix, and delivers the anonymized release only through presigned links
+    description: A batch CLI reads raw clips from a restricted B2 prefix with one key, writes an anonymized release and a JSONL report row per file with a separate prefix-scoped key, verifies the result, and signs time-limited download links for the release with a third key that cannot read the raw footage.
+    architectures: [cvat-annotation-pipeline, label-studio-annotation-pipeline]
+    relevance: Face anonymization of raw captures before they are attached to an annotation tool, with raw and release access separated by scoped keys
+
   - id: b2-event-broker
     name: B2 Event Broker
     url: https://github.com/backblaze-b2-samples/b2-event-broker

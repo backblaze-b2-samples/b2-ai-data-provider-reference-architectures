@@ -42,6 +42,7 @@ Canonical Backblaze product documentation: https://www.backblaze.com/docs/cloud-
 - [DuckDB Query-in-Place](https://github.com/backblaze-b2-samples/duckdb-query-in-place): Validation and analysis of Parquet, CSV, and JSON in B2 with materialized output slices.
 - [B2 Object Lock Incident Evidence](https://github.com/backblaze-b2-samples/b2-object-lock-incident-evidence): Object Lock legal hold or governance retention on incident evidence and the dataset and model versions behind it, with a read audit from bucket access logs.
 - [DJL Object Detection on B2 Capture](https://github.com/backblaze-b2-samples/djl-b2-capture-auto-labeling): A Java worker that runs a pinned RT-DETR detector with DJL on images as they land in B2, writes per-frame detections and a manifest last, and hands a finished batch to a consumer with a prefix-scoped, time-limited download token.
+- [deface Video Anonymization on B2](https://github.com/backblaze-b2-samples/deface-b2-video-anonymization): A Python CLI that blurs faces in captured video and images with deface on CPU before labeling or sharing, keeps raw footage under a restricted prefix, and delivers the anonymized release only through presigned links.
 
 ## Sample applications: operational building blocks
 

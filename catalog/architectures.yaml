@@ -450,6 +450,15 @@ samples:
     architectures: [cvat-annotation-pipeline, label-studio-annotation-pipeline]
     relevance: Face anonymization of raw captures before they are attached to an annotation tool, with raw and release access separated by scoped keys
 
+  - id: ray-data-b2-batch-inference
+    name: Ray Data Batch Inference on B2 Video
+    url: https://github.com/backblaze-b2-samples/ray-data-b2-batch-inference
+    group: workflow
+    summary: A Python CLI that labels captured video in B2 with Ray Data batch inference (OpenCLIP clip tags, RT-DETR keyframe boxes), writes resumable partitioned Parquet labels, and delivers versioned, checksum-verified releases to a recipient bucket through a scoped key
+    description: Ray Data reads clips from B2 through PyArrow's S3 filesystem and decodes and labels them in map_batches on a laptop CPU, a GPU machine or a Ray cluster. Labels and a throughput report land in B2 as partitioned Parquet; a release is copied with the manifest written last and delivered into a separate recipient bucket with a key that is checked to have no access to the source bucket, then read back by SHA-256.
+    architectures: [cvat-annotation-pipeline, fiftyone-dataset-curation-pipeline]
+    relevance: Model pre-labeling of B2-held video at batch scale on compute next to the data, and bucket-to-bucket release delivery as an alternative to presigned URLs
+
   - id: b2-event-broker
     name: B2 Event Broker
     url: https://github.com/backblaze-b2-samples/b2-event-broker
